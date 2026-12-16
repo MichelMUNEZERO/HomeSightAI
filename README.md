@@ -10,10 +10,12 @@ Non-invasive anaemia detection from images of the eye's conjunctiva (inner lower
 Download and extract the images into `Data/anemiadata/` (the data is not stored in this repo).
 
 ## Pipeline
+See [docs/PROGRESS.md](docs/PROGRESS.md) for a detailed explanation of each step.
+
 | Step | Script | Status |
 |------|--------|--------|
-| 1. Data cleaning | `src/01_clean.py` | done |
-| 2. Preprocessing | | todo |
+| 1. Data cleaning | `notebooks/01_cleaning.ipynb`, `src/01_clean.py` | done |
+| 2. Preprocessing | `notebooks/02_preprocessing.ipynb` | done |
 | 3. EDA | | todo |
 | 4. Baseline model | | todo |
 | 5. Algorithm selection | | todo |
