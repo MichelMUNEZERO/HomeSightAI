@@ -12,7 +12,7 @@ Download and extract the images into `Data/anemiadata/` (the data is not stored 
 ## Pipeline
 | Step | Script | Status |
 |------|--------|--------|
-| 1. Data cleaning | `src/01_clean.py` | in progress |
+| 1. Data cleaning | `src/01_clean.py` | done |
 | 2. Preprocessing | | todo |
 | 3. EDA | | todo |
 | 4. Baseline model | | todo |

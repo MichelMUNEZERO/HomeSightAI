@@ -36,7 +36,11 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "Data" / "anemiadata"
 OUT_DIR = ROOT / "Data" / "clean"
-NEAR_DUP_DISTANCE = 4  # max Hamming distance (out of 64 bits) to call two images "the same photo"
+# Max Hamming distance (out of 64 bits) to call two images "the same photo".
+# Checked visually: distance 0 = same photo under another ID (e.g. Anemic-001FV / Anemic-001RA);
+# distance >= 2 already matches DIFFERENT photos (all conjunctivas are similar red crescents),
+# including anemic vs non-anemic pairs. So only exact hash matches are merged.
+NEAR_DUP_DISTANCE = 0
 
 
 # ---------- helpers ----------------------------------------------------------
