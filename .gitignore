@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (download from Mendeley, see README)
+Data/
+
+# Models / outputs
+models/*.pt
+models/*.pth
+*.log

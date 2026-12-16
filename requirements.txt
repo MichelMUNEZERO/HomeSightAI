@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+numpy
+pandas
+pillow
+matplotlib
+seaborn
+scikit-learn
+opencv-python-headless
+imagehash
+tqdm
+timm
+joblib
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+jupyter
+ipykernel
